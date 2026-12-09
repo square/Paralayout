@@ -6,8 +6,10 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/upload-artifact@v3.2.1'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'ruby/setup-ruby@v1.348.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'

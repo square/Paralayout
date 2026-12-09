@@ -21,8 +21,6 @@ jobs:
           ruby-version: '3.3.5'
       - name: Checkout Repo
         uses: actions/checkout@v4.4.0
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
       - name: Select Xcode Version
         run: sudo xcode-select --switch /Applications/Xcode_15.4.app/Contents/Developer
       - name: Bundle Install
